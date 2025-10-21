@@ -1,0 +1,1 @@
+{"mappings":"ACEA,QAAQ,GAAG,CAAC","sources":["<anon>","src/main.js"],"sourcesContent":["\"use strict\";\nconsole.log(\"Hello World!\");\n\n//# sourceMappingURL=index.fc6a8397.js.map\n","'use strict';\n\nconsole.log('Hello World!');\n"],"names":["console","log"],"version":3,"file":"index.fc6a8397.js.map"}
